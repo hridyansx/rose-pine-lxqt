@@ -28,10 +28,3 @@ while IFS= read -r -d '' src_file; do
     cp "$tmp_dir/$variant.$ext" "dist/themes/$variant/$rel_path"
   done
 done < <(find template/themes -type f -print0)
-
-# 3. Copy binary PNGs (if stored in assets/) into each theme variant
-if [ -d assets ]; then
-  for variant in rose-pine rose-pine-moon rose-pine-dawn; do
-    cp -f assets/*.png "dist/themes/$variant/" 2>/dev/null || true
-  done
-fi
