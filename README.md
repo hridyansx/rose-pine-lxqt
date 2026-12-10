@@ -58,15 +58,15 @@ sudo ./install.sh -g          # Install all flavors system-wide
 
 ### Rosé Pine
 
-<img width="256" alt="Rosé Pine with LXQt" src="https://github.com/user-attachments/assets/3d9df6a3-0ee3-43f2-b934-83cf8f2806c2" />
+<img width="256" alt="Rosé Pine with LXQt" src="https://raw.githubusercontent.com/hridyansx/rose-pine-lxqt/main/rose-pine.jpg" />
 
 ### Rosé Pine Moon
 
-<img width="256" alt="Rosé Pine Moon with LXQt" src="https://github.com/user-attachments/assets/0acf279b-492c-4d75-acba-9de1d6cc8fcb" />
+<img width="256" alt="Rosé Pine Moon with LXQt" src="https://raw.githubusercontent.com/hridyansx/rose-pine-lxqt/main/rose-pine-moon.jpg" />
 
 ### Rosé Pine Dawn
 
-<img width="256" alt="Rosé Pine Dawn with LXQt" src="https://github.com/user-attachments/assets/fb1b1d16-55e8-45db-b388-7c25250b8022" />
+<img width="256" alt="Rosé Pine Dawn with LXQt" src="https://raw.githubusercontent.com/hridyansx/rose-pine-lxqt/main/rose-pine-dawn.jpg" />
 
 ## Thanks to
 
