@@ -1,0 +1,11 @@
+[Palette]
+base_color=$surface
+highlight_color=$rose
+highlighted_text_color=$base
+link_color=$iris
+link_visited_color=$subtle
+text_color=$text
+tooltip_base_color=$overlay
+tooltip_text_color=$text
+window_color=$base
+window_text_color=$text
