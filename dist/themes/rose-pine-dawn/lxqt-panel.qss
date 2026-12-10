@@ -7,7 +7,7 @@
  */
 
 LXQtPanel #BackgroundWidget {
-    background: palette(text);
+    background: palette(window);
 }
 
 /*
@@ -20,9 +20,9 @@ QMenu > QToolButton:pressed {
 }
 
 QToolTip {
-    border: 1px solid palette(text);
-    background: palette(window);
-    color: palette(text);
+    border: 1px solid palette(window);
+    background: palette(tooltip-base);
+    color: palette(tooltip-text);
     padding: 1px;
     margin: 0px;
 }
@@ -40,7 +40,7 @@ LXQtPanelPlugin {
 
 Plugin > QWidget,
 Plugin > QWidget > QWidget {
-    color: palette(window);
+    color: palette(window-text);
 }
 
 Plugin > QToolButton,
@@ -51,14 +51,14 @@ LXQtPanelPlugin > QToolButton {
     border: 0px solid transparent;
     outline: none;
     qproperty-iconSize: 24px;
-    color: palette(window);
+    color: palette(window-text);
 }
 
 Plugin > QToolButton:hover,
 Plugin > QWidget > QToolButton:hover,
 LXQtPanelPlugin > QToolButton:hover {
-    color: palette(window);
-    background: palette(text);
+    color: palette(window-text);
+    background: #fffaf3;
 }
 
 Plugin > QToolButton:pressed,
@@ -71,7 +71,7 @@ LXQtPanelPlugin > QToolButton:pressed {
  * Menus
  */
 QMenu {
-    background-color: palette(text);
+    background-color: #f2e9e1;
     padding: 0;
 }
 
@@ -82,7 +82,7 @@ QMenu::icon {
 }
 
 QMenu::item {
-    color: palette(window);
+    color: palette(window-text);
     border: 1px solid transparent;
     padding: 5px;
 }
@@ -93,7 +93,7 @@ QMenu::item:selected {
 }
 
 QMenu::item:selected:disabled {
-    background-color: palette(text);
+    background-color: #f2e9e1;
 }
 
 QMenu::item:disabled {
@@ -113,7 +113,7 @@ QMenu::left-arrow {
 */
 QCalendarWidget QAbstractItemView:enabled {
     color: palette(text);
-    background: palette(window);
+    background: palette(base);
     selection-background-color: palette(highlight);
     selection-color: palette(highlighted-text);
 }
@@ -123,18 +123,18 @@ QCalendarWidget QAbstractItemView:disabled {
 }
 
 QCalendarWidget QWidget {
-    alternate-background-color: palette(window);
+    alternate-background-color: #fffaf3;
 }
 
 QCalendarWidget #qt_calendar_navigationbar {
-    background-color: palette(text);
-    color: palette(window);
+    background-color: palette(window);
+    color: palette(window-text);
     padding: 2px;
 }
 
 QCalendarWidget QToolButton {
-    color: palette(window);
-    background: palette(text);
+    color: palette(window-text);
+    background: palette(window);
     padding: 2px;
     margin: 2px;
 }
@@ -164,8 +164,8 @@ QCalendarWidget #qt_calendar_prevmonth {
 
 QCalendarWidget QMenu {
     margin: 4px;
-    background-color: palette(text);
-    color: palette(window);
+    background-color: #f2e9e1;
+    color: #464261;
 }
 
 QCalendarWidget QMenu::item:selected {
@@ -174,7 +174,7 @@ QCalendarWidget QMenu::item:selected {
 }
 
 QCalendarWidget QSpinBox {
-    color: palette(window);
+    color: #464261;
     background-color: #f2e9e1;
     selection-background-color: palette(highlight);
     selection-color: palette(highlighted-text);
@@ -194,10 +194,10 @@ LXQtWorldClockPopup {
 }
 
 #MainMenu {
-    background: palette(text);
+    background: palette(window);
     qproperty-icon: url(mainmenu.svg);
     padding: 2px;
-    color: palette(window);
+    color: palette(window-text);
 }
 
 #MainMenu:hover {
@@ -210,21 +210,21 @@ LXQtWorldClockPopup {
 }
 
 #MainMenu QLineEdit {
-    background: palette(text);
+    background: #f2e9e1;
     border: none;
     padding: 6px;
     margin-bottom: 1px;
-    color: palette(window);
+    color: #464261;
 }
 
 #MainMenu ActionView {
     border: none;
-    background: palette(text);
-    color: palette(window);
+    background: #f2e9e1;
+    color: #464261;
 }
 
 #MainMenu ActionView::item {
-    border: 1px solid palette(text);
+    border: 1px solid #f2e9e1;
     padding: 3px 0;
 }
 
@@ -242,10 +242,10 @@ ActionView::item:hover {
 }
 
 #FancyMenu {
-    background: palette(text);
+    background: palette(window);
     qproperty-icon: url(mainmenu.svg);
     padding: 2px;
-    color: palette(window);
+    color: palette(window-text);
 }
 
 #FancyMenu:hover {
@@ -258,33 +258,33 @@ ActionView::item:hover {
 }
 
 #FancyMenu QLabel {
-    color: palette(window);
+    color: palette(window-text);
 }
 
 #FancyMenu QLineEdit {
-    background: palette(text);
+    background: #f2e9e1;
     border: none;
     padding: 6px;
     margin-bottom: 1px;
-    color: palette(window);
+    color: #464261;
 }
 
 LXQtFancyMenuWindow{
-    background: palette(text);
+    background: #f2e9e1;
 }
 
 #FancyMenu #AppView {
     border: none;
-    background: palette(text);
-    color: palette(window);
-    border: 1px solid palette(window);
+    background: #f2e9e1;
+    color: #464261;
+    border: 1px solid #fffaf3;
 }
 
 #FancyMenu QListView::item {
-    border: 1px solid palette(text);
+    border: 1px solid #f2e9e1;
     padding: 3px 0;
-    color: palette(window);
-    background: palette(text);
+    color: #464261;
+    background: #f2e9e1;
 }
 
 #FancyMenu QListView::item:selected,
@@ -298,7 +298,7 @@ QListView::item:hover {
     border-radius: 4px;
     border: 1px solid transparent;
     padding: 4px;
-    background: palette(text);
+    background: #f2e9e1;
 }
 
 #FancyMenu QToolButton:hover,
@@ -361,8 +361,8 @@ QListView::item:hover {
  * QuickLaunch
  */
 #QuickLaunchPlaceHolder {
-    color: palette(window);
-    background: palette(text);
+    color: palette(window-text);
+    background: palette(window);
     padding: 0 5px;
 }
 
@@ -373,7 +373,7 @@ QListView::item:hover {
 }
 
 #QuickLaunch QToolButton:hover {
-    background: rgba(0, 0, 0, 45%);
+    background: #fffaf3;
 }
 
 #QuickLaunch QToolButton:pressed {
@@ -390,14 +390,18 @@ QListView::item:hover {
 }
 
 #TaskBar QToolButton:on {
-    background: rgba(0, 0, 0, 45%);
+    background: #fffaf3;
     border-left: 3px solid palette(highlight);
 }
 
 #TaskBar QToolButton:hover {
     border-left: 3px solid #dfdad9;
-    background: palette(highlight);
-    color: palette(highlighted-text);
+    background: #fffaf3;
+    color: palette(window-text);
+}
+
+#TaskBar QToolButton:on:hover {
+    border-left: 3px solid palette(highlight);
 }
 
 #TaskBar QToolButton:pressed {
@@ -410,8 +414,8 @@ QListView::item:hover {
 }
 
 #TaskBar LXQtGroupPopup {
-    background: palette(text);
-    color: palette(window);
+    background: #f2e9e1;
+    color: #464261;
     border: 1px solid palette(highlight);
 }
 
@@ -442,7 +446,7 @@ TrayIcon {
 }
 
 #LXQtMountPlugin QToolButton:hover {
-    background: rgba(0, 0, 0, 45%);
+    background: #fffaf3;
 }
 
 #LXQtMountPlugin QToolButton:pressed {
@@ -450,8 +454,8 @@ TrayIcon {
 }
 
 #LXQtMountPopup {
-    background-color: palette(text);
-    color: palette(window);
+    background-color: #f2e9e1;
+    color: #464261;
     padding: 4px;
 }
 
@@ -464,9 +468,9 @@ TrayIcon {
 #LXQtMountPopup #EjectButton,
 #LXQtMountPopup #DiskButton {
     qproperty-iconSize: 22px;
-    background-color: palette(text);
+    background-color: #f2e9e1;
     border: none;
-    color: palette(window);
+    color: #464261;
     padding: 4px;
 }
 
@@ -478,8 +482,8 @@ TrayIcon {
 
 #LXQtMountPopup #NoDiskLabel {
     margin: 6px;
-    color: palette(window);
-    background: palette(text);
+    color: #464261;
+    background: #f2e9e1;
 }
 
 /*
@@ -492,7 +496,7 @@ TrayIcon {
 }
 
 #VolumePlugin QToolButton:hover {
-    background: rgba(0, 0, 0, 45%);
+    background: #fffaf3;
 }
 
 #VolumePlugin QToolButton:pressed {
@@ -500,8 +504,8 @@ TrayIcon {
 }
 
 VolumePopup, VolumePopup QScrollArea, VolumePopup QWidget {
-    color: palette(window);
-    background: palette(text);
+    color: #464261;
+    background: #f2e9e1;
     padding: 0 2px;
 }
 
@@ -534,14 +538,14 @@ VolumePopup QSlider::handle:horizontal {
 
 VolumePopup QSlider::sub-page:horizontal {
     background: palette(highlight);
-    border: 1px solid palette(text);
+    border: 1px solid #f2e9e1;
     border-radius: 3px;
     color: palette(highlighted-text);
 }
 
 VolumePopup QSlider::add-page:horizontal {
     background: palette(window);
-    border: 1px solid palette(text);
+    border: 1px solid #f2e9e1;
     border-radius: 3px;
 }
 
@@ -549,8 +553,8 @@ VolumePopup QSlider::add-page:horizontal {
  * Backlight
  */
 #Backlight > SliderDialog > QToolButton {
-    color: palette(window);
-    background: palette(text);
+    color: palette(window-text);
+    background: #f2e9e1;
     padding: 2px 2px;
     margin: 2px;
     border: none;
@@ -563,13 +567,13 @@ VolumePopup QSlider::add-page:horizontal {
 }
 
 #Backlight > SliderDialog {
-    background: palette(text);
+    background: #f2e9e1;
     margin: 2px;
     padding: 2px;
 }
 
 #Backlight > SliderDialog > QSlider {
-    background: palette(text);
+    background: #f2e9e1;
     margin: 2px;
     padding: 2px;
 }
@@ -589,14 +593,14 @@ VolumePopup QSlider::add-page:horizontal {
 
 #Backlight > SliderDialog > QSlider::add-page:vertical {
     background: palette(highlight);
-    border: 1px solid palette(text);
+    border: 1px solid #f2e9e1;
     border-radius: 3px;
     color: palette(highlighted-text);
 }
 
 #Backlight > SliderDialog > QSlider::sub-page:vertical {
     background: palette(window);
-    border: 1px solid palette(text);
+    border: 1px solid #f2e9e1;
     border-radius: 3px;
 }
 
@@ -609,7 +613,7 @@ VolumePopup QSlider::add-page:horizontal {
 }
 
 #Clock:hover {
-    background: rgba(0, 0, 0, 25%);
+    background: #fffaf3;
 }
 
 #Clock:pressed {
@@ -622,7 +626,7 @@ VolumePopup QSlider::add-page:horizontal {
 
 #Clock QLabel {
     margin: 2px;
-    color: palette(window);
+    color: palette(window-text);
     qproperty-alignment: alignCenter;
 }
 
@@ -636,7 +640,7 @@ VolumePopup QSlider::add-page:horizontal {
 }
 
 #ShowDesktop:hover {
-    background: rgba(0, 0, 0, 45%);
+    background: #fffaf3;
 }
 
 #ShowDesktop:pressed {
@@ -648,19 +652,19 @@ VolumePopup QSlider::add-page:horizontal {
  */
 #DesktopSwitch QToolButton {
     margin: 2px;
-    color: palette(window);
+    color: palette(window-text);
     border-left: 3px solid #dfdad9;
-    background: palette(text);
+    background: palette(window);
 }
 
 #DesktopSwitch QToolButton:on {
-    background: rgba(0, 0, 0, 25%);
+    background: #fffaf3;
     border-left: 3px solid palette(highlight);
 }
 
 #DesktopSwitch QToolButton:hover {
-    background: palette(highlight);
-    color: palette(highlighted-text);
+    background: #fffaf3;
+    color: palette(window-text);
 }
 
 #DesktopSwitch QToolButton:pressed {
@@ -696,12 +700,12 @@ VolumePopup QSlider::add-page:horizontal {
 }
 
 #WorldClock:hover {
-    background: rgba(0, 0, 0, 25%);
+    background: #fffaf3;
 }
 
 #WorldClock QLabel {
     margin: 2px;
-    color: palette(window);
+    color: palette(window-text);
 }
 
 /*
@@ -748,7 +752,7 @@ VolumePopup QSlider::add-page:horizontal {
 }
 
 #DomPlugin QToolButton:hover {
-    background: rgba(0, 0, 0, 45%);
+    background: #fffaf3;
 }
 
 #DomPlugin QToolButton:pressed {
