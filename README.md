@@ -8,15 +8,15 @@
 ## Usage
 
 1. Browse to the `dist` folder inside the repository and download the theme folder and palette file for your favorite flavor:
-    - **Rosé Pine:** `dist/themes/rose-pine` and `dist/palettes/rose-pine`
-    - **Rosé Pine Moon:** `dist/themes/rose-pine-moon` and `dist/palettes/rose-pine-moon`
-    - **Rosé Pine Dawn:** `dist/themes/rose-pine-dawn` and `dist/palettes/rose-pine-dawn`
+    - **Rosé Pine:** `dist/themes/rose-pine` and `dist/palettes/Rose-pine`
+    - **Rosé Pine Moon:** `dist/themes/rose-pine-moon` and `dist/palettes/Rose-pine-moon`
+    - **Rosé Pine Dawn:** `dist/themes/rose-pine-dawn` and `dist/palettes/Rose-pine-dawn`
 
 2. Paste the **theme folder** (e.g. `rose-pine`) into:
     - `~/.local/share/lxqt/themes` (single user, create folder if missing)
     - `/usr/share/lxqt/themes` (system-wide)
 
-3. Paste the **palette file** (e.g. `rose-pine`) into:
+3. Paste the **palette file** (e.g. `Rose-pine`) into:
     - `~/.local/share/lxqt/palettes` (single user, create folder if missing)
     - `/usr/share/lxqt/palettes` (system-wide)
 

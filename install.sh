@@ -92,7 +92,9 @@ PALETTE_DIR="$DEST_BASE/palettes"
 
 if [[ "$REMOVE" == true ]]; then
   for flavor in "${SELECTED_FLAVORS[@]}"; do
-    rm -rf "$THEME_DIR/$flavor" "$PALETTE_DIR/$flavor"
+    palette_name="${flavor^}"
+    rm -rf "$THEME_DIR/$flavor"
+    rm -f "$PALETTE_DIR/$palette_name" "$PALETTE_DIR/$flavor"
     echo "Removed $flavor from $DEST_BASE"
   done
   exit 0
@@ -112,9 +114,11 @@ fi
 mkdir -p "$THEME_DIR" "$PALETTE_DIR"
 
 for flavor in "${SELECTED_FLAVORS[@]}"; do
+  palette_name="${flavor^}"
   rm -rf "$THEME_DIR/$flavor"
   cp -r "$DIST_THEMES/$flavor" "$THEME_DIR/$flavor"
-  cp "$DIST_PALETTES/$flavor" "$PALETTE_DIR/$flavor"
+  cp "$DIST_PALETTES/$palette_name" "$PALETTE_DIR/$palette_name"
+  rm -f "$PALETTE_DIR/$flavor"
   echo "Installed $flavor -> $DEST_BASE"
 done
 

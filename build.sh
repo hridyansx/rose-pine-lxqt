@@ -7,10 +7,10 @@ mkdir -p dist/palettes dist/themes/{rose-pine,rose-pine-moon,rose-pine-dawn}
 tmp_dir="$(mktemp -d)"
 trap 'rm -rf "$tmp_dir"' EXIT
 
-# 1. Build palette files -> dist/palettes/{rose-pine,rose-pine-moon,rose-pine-dawn}
 bloom build template/palettes/rose-pine -o "$tmp_dir" --skip-readme-update
 for variant in rose-pine rose-pine-moon rose-pine-dawn; do
-  cp "$tmp_dir/$variant" "dist/palettes/$variant"
+  palette_name="${variant^}"
+  cp "$tmp_dir/$variant" "dist/palettes/$palette_name"
 done
 
 # 2. Build every theme file individually and restore its original filename & subfolder
