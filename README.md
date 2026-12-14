@@ -54,19 +54,23 @@ sudo ./install.sh -g          # Install all flavors system-wide
 ./install.sh -r               # Uninstall all flavors for current user
 ```
 
+### Recommended themes to pair with
+- [Rosé Pine GTK Theme](https://github.com/rose-pine/gtk)
+- [Rosé Pine Cursors](https://github.com/rose-pine/cursors)
+
 ## Gallery
 
 ### Rosé Pine
 
-<img width="256" alt="Rosé Pine with LXQt" src="https://raw.githubusercontent.com/hridyansx/rose-pine-lxqt/main/rose-pine.jpg" />
+<img width="512" alt="Rosé Pine with LXQt" src="https://raw.githubusercontent.com/hridyansx/rose-pine-lxqt/main/rose-pine.jpg" />
 
 ### Rosé Pine Moon
 
-<img width="256" alt="Rosé Pine Moon with LXQt" src="https://raw.githubusercontent.com/hridyansx/rose-pine-lxqt/main/rose-pine-moon.jpg" />
+<img width="512" alt="Rosé Pine Moon with LXQt" src="https://raw.githubusercontent.com/hridyansx/rose-pine-lxqt/main/rose-pine-moon.jpg" />
 
 ### Rosé Pine Dawn
 
-<img width="256" alt="Rosé Pine Dawn with LXQt" src="https://raw.githubusercontent.com/hridyansx/rose-pine-lxqt/main/rose-pine-dawn.jpg" />
+<img width="512" alt="Rosé Pine Dawn with LXQt" src="https://raw.githubusercontent.com/hridyansx/rose-pine-lxqt/main/rose-pine-dawn.jpg" />
 
 ## Thanks to
 
